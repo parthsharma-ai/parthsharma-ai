@@ -12,7 +12,7 @@
 *  Currently focused on **Generative AI, Agentic AI & Computer Vision**
 *  Interested in building **production-oriented AI systems**
 *  Enjoy solving problems and turning ideas into working projects
-*  2× Hackathon Winner
+*  3× Hackathon Winner
 *  Currently strengthening my **Data Structures & Algorithms** for technical interviews
 
 ---
